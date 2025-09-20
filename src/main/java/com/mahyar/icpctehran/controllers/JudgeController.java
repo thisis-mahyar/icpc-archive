@@ -64,7 +64,7 @@ public class JudgeController extends HttpServlet {
             req.setAttribute("contest_year", contestYear);
             req.setAttribute("language", Util.getLanguage(languageId));
             req.setAttribute("submission_response_dto", submissionResponseDTO);
-            req.setAttribute("source_code", Util.formatCode(sourceCode));
+            req.setAttribute("source_code", Util.formatCode(submissionResponseDTO.getStdOut()));
             req.setAttribute("submission_time", new Date().toString());
 
             submissionDAO.save(new Submission("", Util.getLanguage(languageId), (User) session.getAttribute("user"), problemDAO.findById(problemId)));

@@ -6,11 +6,13 @@ public class SubmissionResponseDTO {
     private double time;
     private double memory;
     private Status status;
+    private String stdOut;
 
     public SubmissionResponseDTO(SubmissionResponse submissionResponse) {
         this.time = Double.parseDouble(submissionResponse.getTime());
         this.memory = submissionResponse.getMemory();
         this.status = submissionResponse.getStatus();
+        this.stdOut = submissionResponse.getStdout();
     }
 
     public double getTime() {
@@ -37,12 +39,21 @@ public class SubmissionResponseDTO {
         this.status = status;
     }
 
+    public String getStdOut() {
+        return stdOut;
+    }
+
+    public void setStdOut(String stdOut) {
+        this.stdOut = stdOut;
+    }
+
     @Override
     public String toString() {
         return "SubmissionResponseDTO{" +
-                "time='" + time + '\'' +
+                "time=" + time +
                 ", memory=" + memory +
                 ", status=" + status +
+                ", stdOut='" + stdOut + '\'' +
                 '}';
     }
 }
