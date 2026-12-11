@@ -1,0 +1,50 @@
+INSERT
+INTO
+    icpc_archive.samples
+    (
+        problem_id,
+        number,
+        input,
+        output,
+        note
+    )
+VALUES
+    (
+        70,
+        1,
+        '
+        3 4
+        .23s
+        4.2x
+        xx.1
+        ',
+        '
+        5
+        ',
+        NULL
+    );
+
+INSERT
+INTO
+    icpc_archive.samples
+    (
+        problem_id,
+        number,
+        input,
+        output,
+        note
+    )
+VALUES
+    (
+        70,
+        2,
+        '
+        2 2
+        4s
+        22
+        ',
+        '
+        1
+        ',
+        NULL
+    );

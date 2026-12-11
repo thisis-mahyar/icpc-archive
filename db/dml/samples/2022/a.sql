@@ -1,0 +1,51 @@
+INSERT
+INTO
+    icpc_archive.samples
+    (
+        problem_id,
+        number,
+        input,
+        output,
+        note
+    )
+VALUES
+    (
+        48,
+        1,
+        '
+        2
+        11
+        68
+        ',
+        '
+        79
+        ',
+        NULL
+    );
+
+INSERT
+INTO
+    icpc_archive.samples
+    (
+        problem_id,
+        number,
+        input,
+        output,
+        note
+    )
+VALUES
+    (
+        48,
+        2,
+        '
+        4
+        110
+        -5
+        0
+        27
+        ',
+        '
+        132
+        ',
+        NULL
+    );
